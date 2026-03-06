@@ -1,0 +1,9 @@
+{
+  "name": "intro-monorepo-app-e2e",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "apps/intro-monorepo-app-e2e/src",
+  "implicitDependencies": ["intro-monorepo-app"],
+  "// targets": "to see all targets run: nx show project intro-monorepo-app-e2e --web",
+  "targets": {}
+}
